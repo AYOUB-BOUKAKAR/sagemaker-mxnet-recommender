@@ -12,3 +12,5 @@ __pycache__/
 .env
 *.pem
 credentials
+
+*.tar.gz
